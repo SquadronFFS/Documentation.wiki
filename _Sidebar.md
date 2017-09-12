@@ -1,5 +1,5 @@
 # FFS Wiki
-## [[Home | Home]]
+### [[Home | Home]]
 * [[Mission | Mission]]
 * [[Links | Links]]
 ## Resources
