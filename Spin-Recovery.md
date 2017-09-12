@@ -5,9 +5,8 @@
 * Drop Throttle
 * Apply opposing rudder to the spin direction
 * Point nose down toward the ground
-* Watch/Feel the plane come back under control
-** test
-* Slowly increase throttle and pull out of the dive.
+* Watch/Feel the plane come back under control, careful there is a window of time this occurs if you miss it you may just end up reversing your spin
+* Slowly increase throttle and pull out of the dive, don't throttle up too hard you may over-rev the engine which would mean total engine failure.
 
 ## Resources
 These videos do an excellent job of explaining two different forms of stalls:
