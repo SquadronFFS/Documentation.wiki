@@ -33,7 +33,7 @@ _**"So, who is this 'WookieeCat', anyway?"**_  Well, if it matters to you, I'm a
 3. Once in the Discord server, contact one of the training officers, who will then schedule Basic Flight Training.  Upon passing, you'll be welcomed into the unit.
 4. Profit.
 
-## <<FOR OTHER UNITS>>
+## FOR OTHER UNITS
 ### How to work with FFS:
 1. Send me a PM on these forums and I'll give you an invite to our Discord server.  We have a channel for Squadron guests, so you're welcome to contact us any time you'd like.
 2. FFS will not accept recruitment of members from your unit unless they're given written permission by the owner of your unit or until the member has been separated from your unit for longer than 1 month.  We do not intend to steal pilots from other units we work with or otherwise, so this is our policy & promise to our cooperative units.
