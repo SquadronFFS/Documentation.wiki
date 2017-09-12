@@ -2,3 +2,6 @@
 ## [[Home | Home]]
 * [[Mission | Mission]]
 * [[Links | Links]]
+
+## Resources
+[[ Basic Flight Training | BFT]]
