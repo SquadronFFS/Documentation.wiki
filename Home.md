@@ -1,3 +1,2 @@
-Welcome to the Documentation wiki for FFS Squadron!
-
-# Test
+# Welcome to the Documentation wiki for FFS Squadron!
+## Who we are...
