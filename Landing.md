@@ -1,1 +1,6 @@
 # Landing Information
+
+## Resources
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/jzvs_8lS02A/0.jpg)](http://www.youtube.com/watch?v=jzvs_8lS02A "Video Title")
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/NnSC_FdwsK0/0.jpg)](http://www.youtube.com/watch?v=NnSC_FdwsK0 "Video Title")
