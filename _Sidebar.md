@@ -3,5 +3,5 @@
 ### [[Mission | Mission]]
 ### [[Links | Links]]
 ## Resources
-* [[ Basic Flight Training | BFT]]
-** [[Spin Recovery | Spin Recovery]]
+### [[ Basic Flight Training | BFT]]
+* [[Spin Recovery | Spin Recovery]]
