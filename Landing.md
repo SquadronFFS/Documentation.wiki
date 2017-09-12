@@ -1,5 +1,8 @@
 # Landing Information
 
+## The Landing Pattern
+[[ images/pattern.png]] 
+
 ## Resources
 These videos are the best place to start:
 
