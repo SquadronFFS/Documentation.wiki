@@ -1,6 +1,6 @@
 # FFS Wiki
 ### [[Home | Home]]
-### [[Mission | Mission]]
+* [[Mission | Mission]]
 ## Resources
 ### [[ Basic Flight Training | BFT]]
 * [[Spin Recovery | Spin Recovery]]
