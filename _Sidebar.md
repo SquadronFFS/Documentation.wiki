@@ -1,2 +1,2 @@
 # FFS Wiki
-* [Home
+* [Home]
