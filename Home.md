@@ -1,3 +1,3 @@
 # Welcome to the wiki for FFS Squadron!
-[[images/ffs_logo.jpg]]
+[[images/ffs_poster.jpg]]
 ## Who we are...
