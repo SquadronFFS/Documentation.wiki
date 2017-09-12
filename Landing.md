@@ -5,7 +5,7 @@
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/zfz3KH-APVw/0.jpg)](http://www.youtube.com/watch?v=zfz3KH-APVw "Video Title")
 ### Advanced Topics
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/jzvs_8lS02A/0.jpg)](http://www.youtube.com/watch?v=jzvs_8lS02A "Video Title")
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/DAXWfu95TGQ/0.jpg)](http://www.youtube.com/watch?v=DAXWfu95TGQ "Video Title")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/5cFUlSpJOms/0.jpg)](http://www.youtube.com/watch?v=5cFUlSpJOms "Video Title")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/DAXWfu95TGQ/0.jpg)](http://www.youtube.com/watch?v=DAXWfu95TGQ "Video Title")
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/V9cBXMpdECY/0.jpg)](http://www.youtube.com/watch?v=V9cBXMpdECY "Video Title")
 
