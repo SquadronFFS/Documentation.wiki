@@ -4,4 +4,4 @@
 ### [[Links | Links]]
 ## Resources
 ### [[ Basic Flight Training | BFT]]
-#### [[Spin Recovery | Spin Recovery]]
+##### [[Spin Recovery | Spin Recovery]]
