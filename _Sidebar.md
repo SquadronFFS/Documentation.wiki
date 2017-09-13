@@ -3,7 +3,7 @@
 * [[Mission | Mission]]
 ## Resources
 ### Basic Flight Training
-* [[BFT | BFT]]
+* [[BFT Preparations | BFT]]
 * [[Spin Recovery | Spin Recovery]]
 * [[Landing | Landing]]
 
